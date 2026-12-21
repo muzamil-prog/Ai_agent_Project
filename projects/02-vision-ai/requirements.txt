@@ -1,0 +1,13 @@
+openai
+python-dotenv
+requests
+streamlit
+pillow
+moviepy
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2
+tenacity
+pyyaml
+gradio_client
+opencv-python-headless
