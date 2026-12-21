@@ -1,0 +1,51 @@
+{
+  "title": "THE LAST SIGNAL",
+  "tagline": "Some signals are not meant to be answered.",
+  "genre": "Cinematic Mystery Thriller",
+  "target_duration_seconds": 1800,
+  "target_duration_minutes": 30,
+  "language": "english",
+  "alternate_language": "urdu",
+  "ending_style": "mind_blowing_twist",
+  "main_character": {
+    "name": "Adam Raza",
+    "age": 29,
+    "role": "Investigative journalist",
+    "appearance": "A 29-year-old South Asian man, short dark hair, light beard, thoughtful eyes, dark casual jacket"
+  },
+  "premise": "An investigative journalist receives a mysterious radio transmission from a railway station abandoned twenty-seven years ago. The transmission contains his name, a warning about the future, and a voice that sounds exactly like his own.",
+  "central_mystery": "Who is transmitting messages from the abandoned railway station, and why does the voice sound like Adam?",
+  "story_sections": [
+    {
+      "id": "section_01",
+      "title": "The Mysterious Transmission",
+      "duration_seconds": 240
+    },
+    {
+      "id": "section_02",
+      "title": "The Abandoned Station",
+      "duration_seconds": 300
+    },
+    {
+      "id": "section_03",
+      "title": "The Missing Passengers",
+      "duration_seconds": 300
+    },
+    {
+      "id": "section_04",
+      "title": "The Underground Discovery",
+      "duration_seconds": 360
+    },
+    {
+      "id": "section_05",
+      "title": "The Last Train",
+      "duration_seconds": 300
+    },
+    {
+      "id": "section_06",
+      "title": "The Final Revelation",
+      "duration_seconds": 300
+    }
+  ],
+  "scenes": []
+}

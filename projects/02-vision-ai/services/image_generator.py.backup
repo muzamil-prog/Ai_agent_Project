@@ -1,0 +1,189 @@
+import os
+import time
+import base64
+from pathlib import Path
+
+import requests
+from dotenv import load_dotenv
+
+
+BASE_DIR = Path(__file__).resolve().parent.parent
+load_dotenv(BASE_DIR / ".env", override=True)
+
+
+class ImageGenerator:
+
+    BASE_URL = "https://aihorde.net/api/v2"
+
+    def __init__(self):
+        self.api_key = os.getenv("AI_HORDE_API_KEY")
+
+        if not self.api_key:
+            raise ValueError("AI_HORDE_API_KEY is missing in .env")
+
+        self.headers = {
+            "apikey": self.api_key,
+            "Client-Agent": "VISION-AI:1.0:vision-ai-project"
+        }
+
+    def generate_image(
+        self,
+        prompt,
+        filename="test_image.png",
+        source_image=None,
+        denoising_strength=0.35,
+        control_type=None,
+        control_strength=0.7,
+        output_dir=None,
+        width=512,
+        height=512,
+        steps=20
+    ):
+
+        print("Submitting image generation request...")
+
+        params = {
+            "width": width,
+            "height": height,
+            "steps": steps,
+            "n": 1
+        }
+
+        payload = {
+            "prompt": prompt,
+            "params": params,
+            "nsfw": False,
+            "censor_nsfw": True,
+            "models": ["stable_diffusion"]
+        }
+
+        if source_image:
+            source_path = Path(source_image)
+
+            if not source_path.is_absolute():
+                source_path = BASE_DIR / source_path
+
+            if not source_path.exists():
+                raise FileNotFoundError(
+                    f"Reference image not found: {source_path}"
+                )
+
+            payload["source_image"] = base64.b64encode(
+                source_path.read_bytes()
+            ).decode("ascii")
+
+            payload["source_processing"] = "img2img"
+            params["denoising_strength"] = denoising_strength
+
+            print("Image-to-image mode enabled.")
+            print("Reference:", source_path)
+
+        if control_type:
+            params["control_type"] = control_type
+            params["control_strength"] = control_strength
+            params["image_is_control"] = False
+
+            print("ControlNet enabled:", control_type)
+            print("Control strength:", control_strength)
+
+        response = requests.post(
+            f"{self.BASE_URL}/generate/async",
+            headers=self.headers,
+            json=payload,
+            timeout=60
+        )
+
+        if not response.ok:
+            print("\nAI HORDE API ERROR")
+            print("HTTP status:", response.status_code)
+            print("Server message:", response.text[:2000])
+            raise RuntimeError(
+                "AI Horde rejected the image request. See server message above."
+            )
+
+        request_id = response.json()["id"]
+
+        print("Request submitted:", request_id)
+
+        check_url = f"{self.BASE_URL}/generate/check/{request_id}"
+        status_url = f"{self.BASE_URL}/generate/status/{request_id}"
+
+        for attempt in range(120):
+
+            status_response = requests.get(
+                check_url,
+                headers=self.headers,
+                timeout=30
+            )
+            status_response.raise_for_status()
+
+            status = status_response.json()
+
+            print(
+                f"Waiting... {attempt + 1}/120 | "
+                f"Queue position: {status.get('queue_position', 'N/A')}"
+            )
+
+            if status.get("faulted"):
+                raise RuntimeError("AI Horde generation failed.")
+
+            if status.get("done"):
+                break
+
+            time.sleep(5)
+
+        else:
+            raise TimeoutError("Image generation timed out.")
+
+        result_response = requests.get(
+            status_url,
+            headers=self.headers,
+            timeout=60
+        )
+        result_response.raise_for_status()
+
+        generations = result_response.json().get("generations", [])
+
+        if not generations:
+            raise RuntimeError("No image was returned by AI Horde.")
+
+        image_data = generations[0].get("img")
+
+        if not image_data:
+            raise RuntimeError("Image data is missing.")
+
+        if output_dir is None:
+            output_path = BASE_DIR / "assets" / "images" / filename
+        else:
+            destination = Path(output_dir)
+            if not destination.is_absolute():
+                destination = BASE_DIR / destination
+            output_path = destination / filename
+
+        output_path.parent.mkdir(parents=True, exist_ok=True)
+
+        if image_data.startswith("http"):
+            image_response = requests.get(image_data, timeout=60)
+            image_response.raise_for_status()
+            output_path.write_bytes(image_response.content)
+        else:
+            output_path.write_bytes(base64.b64decode(image_data))
+
+        print("\nSUCCESS: Image generated!")
+        print("Saved at:", output_path)
+
+        return str(output_path)
+
+
+if __name__ == "__main__":
+
+    generator = ImageGenerator()
+
+    generator.generate_image(
+        prompt=(
+            "A mysterious ancient city at night, "
+            "a young heroic man discovering a glowing magical artifact, "
+            "Hollywood cinematic lighting, photorealistic, "
+            "ultra detailed, fantasy movie scene"
+        )
+    )

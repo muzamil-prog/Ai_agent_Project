@@ -1,0 +1,659 @@
+{
+  "title_english": "The Basalt Memory",
+  "title_urdu": "بسالٹ کی یاد",
+  "description": "Ayaan Raza, a 27-year-old restorer at the Lahore Museum, discovers a sealed crate in a forgotten basement storage room containing a black basalt tablet covered in ancient geometric engravings. When he touches the circular recess at its centre, the tablet wakes. It can convert any physical object into living digital light - a luminous, breathing copy of the thing itself. But every conversion costs Ayaan one of his own memories. At first the price is small: a bus route, a friend's name. Then Professor Nusrat Baig reveals the Heritage Wing will close in thirty days unless its shattered centrepiece - a black basalt lion - can be restored. Ayaan uses the tablet on the lion and loses his mother's voice. His younger sister Zara, a photography student, begins to notice her brother misplacing pieces of his own life. He uses the tablet one final time on his mother's brass locket and loses her face completely. When Zara finds his hidden notebook listing everything he has lost, Ayaan learns the tablet's law: light does not return, it only gives. He chooses to destroy the tablet in Gallery Three, releasing every memory he traded away in a single blinding wave - losing them all at once instead of one at a time. In the morning he writes everything down so he will never lose it again, and Zara sits beside him, describing their mother's face line by line. He does not remember the light sparrow. But he smiles.",
+  "language": "English and Urdu",
+  "genre": "Cinematic, realistic, emotionally engaging, magical realism drama",
+  "target_scene_duration_seconds": 11,
+  "target_total_duration_seconds": 330,
+  "character_reference": [
+    {
+      "character_name": "Ayaan Raza",
+      "age": "27",
+      "appearance": "Pakistani man, 27, lean build, 5 feet 10 inches, warm light-brown skin, short black wavy hair parted on the left, thin neatly trimmed black beard, small pale scar running through his left eyebrow, dark brown eyes, round wire-rimmed glasses. Identical in every scene.",
+      "clothing": "Beige cotton kurta with sleeves rolled to the forearm, worn under a dark-green museum restoration apron with two front pockets, charcoal grey trousers, brown leather shoes, thin brass restorer's toolkit on a leather belt. Identical in every scene.",
+      "personality": "Patient, meticulous, quietly stubborn, deeply sentimental. He keeps everything he loves inside objects, and he would rather lose himself than lose the things he is responsible for."
+    },
+    {
+      "character_name": "Zara Raza",
+      "age": "22",
+      "appearance": "Pakistani woman, 22, slim, 5 feet 5 inches, olive skin, long dark-brown hair in a loose side braid falling over her right shoulder, almond brown eyes, small silver jhumka earrings, faint dimple on her left cheek. Identical in every scene.",
+      "clothing": "Mustard-yellow kurta with small white block print, white dupatta draped over the left shoulder, dark blue jeans, tan canvas sneakers, vintage film camera hanging on a brown leather strap. Identical in every scene.",
+      "personality": "Warm, blunt, observant. She notices what people try to hide, and she protects her brother even when he does not want protecting."
+    },
+    {
+      "character_name": "Professor Nusrat Baig",
+      "age": "58",
+      "appearance": "Pakistani woman, 58, silver-streaked black hair pulled into a tight low bun, sharp cheekbones, deep brown eyes, reading glasses hanging on a thin gold chain. Identical in every scene.",
+      "clothing": "Dark indigo sari with a thin gold border, cream blouse, black flat shoes, museum ID badge on a lanyard around her neck. Identical in every scene.",
+      "personality": "Authoritative, principled, weary. She has spent thirty years defending things nobody wants to pay for, and she is secretly far more sentimental than she allows anyone to see."
+    },
+    {
+      "character_name": "Chaudhry Imran",
+      "age": "45",
+      "appearance": "Pakistani man, 45, broad shoulders, grey-flecked moustache, close-cropped black hair, weathered brown skin, heavy-lidded eyes. Identical in every scene.",
+      "clothing": "Khaki museum security uniform with a navy shoulder patch, black belt, black boots, brass torch clipped to the belt. Identical in every scene.",
+      "personality": "Quiet, superstitious, kind. He has worked nights in this building for eleven years and believes old objects remember."
+    }
+  ],
+  "visual_style": "Photorealistic cinematic realism, ARRI Alexa 35 with anamorphic lenses, 2.39:1 widescreen, soft natural film grain, shallow depth of field. Palette is warm sepia and dusty ochre for the museum, cut by cyan-white luminous particle light whenever the tablet is active. Practical lighting only: tungsten bulbs, desk lamps, fluorescent tubes, overcast window light. Late-autumn weather, overcast mornings, cold nights. Consistent recurring props: the black basalt tablet (30 cm by 20 cm by 4 cm, matte jet-black stone, rows of shallow geometric cuneiform-like engravings, one circular recess at the centre, a chipped upper-right corner); the terracotta sparrow figurine (6 cm, cracked wing, faded ochre paint); the shattered black basalt lion (1.2 m, Indus-style, fourteen fragments); the brass oval locket with a faded sepia photograph; the cracked porcelain teacup; Ayaan's brown leather notebook.",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 11,
+      "location": "Lahore Museum - Basement Storage Room B, long aisle of wooden crates",
+      "time_and_weather": "Late autumn, early morning, light rain outside, cold grey daylight leaking from a high barred window, one bare hanging bulb inside",
+      "characters_present": [
+        "Ayaan Raza"
+      ],
+      "starting_action": "Ayaan unlocks the steel basement door and steps inside carrying a tray of restoration tools.",
+      "main_action": "He walks the narrow aisle between stacked wooden crates, pulls the cord of the hanging bulb, and dust motes rise through the cone of light as he sets his toolkit on the workbench.",
+      "ending_action": "He stops mid-step. At the far end of the aisle sits a wooden crate whose catalog tag has faded to blank paper. He stares at it.",
+      "continuity_from_previous": "Opening scene, no previous scene.",
+      "continuity_to_next": "Ayaan's discovery of the blank-tagged crate remains unresolved when Professor Baig arrives with an urgent announcement about the museum's closure.",
+      "camera_direction": "Slow dolly-in from behind Ayaan through the doorway, then a low tracking shot gliding along the crates at waist height, ending on a slow push toward the blank-tagged crate.",
+      "narration_english": "Late autumn rain over Lahore. Below the galleries, in a room no visitor has entered for forty years, a young restorer begins his day.",
+      "narration_urdu": "لاہور پر خزاں کی بارش۔ گیلریوں کے نیچے، ایک ایسے کمرے میں جہاں چالیس سال سے کوئی زائر نہیں آیا، ایک نوجوان بحال کار اپنا دن شروع کرتا ہے۔",
+      "image_prompt": "Photorealistic cinematic wide shot of a dusty museum basement storage room in Lahore, long narrow aisle between stacked wooden crates with faded paper tags, a 27-year-old Pakistani man in a beige kurta and dark-green restoration apron standing at a wooden workbench, round wire-rimmed glasses, short black wavy hair, thin black beard, small scar through his left eyebrow, bare hanging bulb casting a warm cone of light, dust motes suspended, cold grey rain light from a high barred window, anamorphic 2.39:1, shallow depth of field, soft film grain.",
+      "video_prompt": "Slow cinematic dolly-in through a steel doorway into a dusty basement storage aisle. The man walks between crates, pulls a hanging bulb cord, warm light blooms, dust motes swirl upward. He sets a brass toolkit on the workbench. He freezes mid-step and looks down the aisle at a wooden crate with a blank faded tag. Camera glides low along the crates and slowly pushes toward the crate. Natural handheld micro-movement, photorealistic, 24fps.",
+      "image_path": "assets/images/scene_01.png"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 11,
+      "location": "Lahore Museum - Basement Storage Room B, workbench area",
+      "time_and_weather": "Late autumn, morning, rain easing outside, cold grey light from the high window",
+      "characters_present": [
+        "Ayaan Raza",
+        "Professor Nusrat Baig"
+      ],
+      "starting_action": "The steel door opens and Professor Baig stands silhouetted in the corridor light, holding a manila folder.",
+      "main_action": "She walks to the workbench and tells Ayaan the Heritage Wing closes in thirty days and the entire basement collection goes into permanent storage.",
+      "ending_action": "She sets the folder down, turns, and leaves. Ayaan looks from the folder to the blank-tagged crate at the end of the aisle.",
+      "continuity_from_previous": "Ayaan is examining the mysterious blank-tagged crate when Professor Baig interrupts him with the thirty-day closure notice.",
+      "continuity_to_next": "Her news gives Ayaan a reason to open the unnamed crate before everything is taken away.",
+      "camera_direction": "Static two-shot at the workbench, then a slow arc around Ayaan as Baig exits frame, ending on an over-the-shoulder shot toward the crate.",
+      "narration_english": "Professor Nusrat Baig brings news. In thirty days the Heritage Wing closes, and everything down here goes into storage forever.",
+      "narration_urdu": "پروفیسر نسارت بیگ خبر لاتی ہیں۔ تیس دن میں ہیریٹیج ونگ بند ہو جائے گا، اور یہاں کا سارا سامان ہمیشہ کے لیے گودام میں چلا جائے گا۔",
+      "image_prompt": "Photorealistic cinematic two-shot in a dusty museum basement, a 58-year-old Pakistani woman in a dark indigo sari with a thin gold border and a museum ID badge on a lanyard, silver-streaked black hair in a tight low bun, reading glasses on a gold chain, placing a manila folder on a wooden workbench beside a young man in a beige kurta and dark-green restoration apron, cold grey rain light from a high barred window, single hanging bulb, anamorphic 2.39:1, shallow depth of field.",
+      "video_prompt": "Steel door swings open, a woman in an indigo sari is silhouetted in corridor light, she walks to the workbench and sets down a folder while speaking. The young man listens without moving. She turns and exits frame. Camera arcs slowly around the man, then settles into an over-the-shoulder view down the aisle toward a wooden crate with a blank tag. Photorealistic, natural light, 24fps.",
+      "image_path": "assets/images/scene_02.png"
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 11,
+      "location": "Lahore Museum - Basement Storage Room B, far end of the aisle",
+      "time_and_weather": "Late autumn, late morning, rain stopped, thin grey daylight",
+      "characters_present": [
+        "Ayaan Raza"
+      ],
+      "starting_action": "Ayaan crosses the aisle carrying a crowbar and a torch, stopping in front of the blank-tagged crate.",
+      "main_action": "He wedges the crowbar under the lid and pries it open with a long groan of old nails, then sweeps the torch across dry straw packing inside.",
+      "ending_action": "The torch beam lands on an oilcloth bundle at the bottom of the crate. He sets the crowbar down and reaches in.",
+      "continuity_from_previous": "He is acting on the decision he made when Baig left, opening the one crate that has no name.",
+      "continuity_to_next": "The bundle in his hands is the tablet he will carry to the workbench.",
+      "camera_direction": "Handheld follow shot behind Ayaan, then a tight insert shot on the crowbar and lid, ending on a slow push into the crate interior as the torch beam finds the bundle.",
+      "narration_english": "One crate at the end of the aisle has no name. Its catalog tag has faded to blank paper. Ayaan opens it.",
+      "narration_urdu": "گلیارے کے آخر میں ایک صندوق ہے جس کا کوئی نام نہیں۔ اس کا کیٹلاگ ٹیگ خالی کاغذ بن چکا ہے۔ ایان اسے کھولتا ہے۔",
+      "image_prompt": "Photorealistic cinematic shot of a 27-year-old Pakistani man in a beige kurta and dark-green restoration apron prying open a dusty wooden crate with a crowbar in a dim basement aisle, torch beam cutting into dry straw packing, faded blank paper tag nailed to the crate, round wire-rimmed glasses, short black wavy hair, thin black beard, small scar through left eyebrow, floating dust, warm bulb light above, anamorphic 2.39:1, shallow depth of field, film grain.",
+      "video_prompt": "Handheld follow shot as the man crosses a dusty aisle with a crowbar and torch. He wedges the bar under a wooden crate lid, nails groan, the lid lifts with a puff of dust. Torch beam sweeps across dry straw inside and lands on an oilcloth bundle. He sets the crowbar down and reaches into the crate. Camera slowly pushes into the crate interior. Photorealistic, natural light, 24fps.",
+      "image_path": "assets/images/scene_03.png"
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 11,
+      "location": "Lahore Museum - Basement Storage Room B, workbench",
+      "time_and_weather": "Late autumn, midday, flat grey daylight, cold room",
+      "characters_present": [
+        "Ayaan Raza"
+      ],
+      "starting_action": "Ayaan carries the oilcloth bundle to the workbench and lays it down carefully.",
+      "main_action": "He unfolds the oilcloth corner by corner, revealing a rectangular black basalt tablet, cold and heavy, its surface covered in rows of shallow geometric engravings.",
+      "ending_action": "He sets the tablet flat, and the hanging bulb above him flickers once. He leans in closer.",
+      "continuity_from_previous": "The bundle he pulled from the crate is now unwrapped on the bench.",
+      "continuity_to_next": "He is about to examine the engravings, which will lead him to the circular recess.",
+      "camera_direction": "Slow overhead top-shot of the workbench as the cloth unfolds, then a tilt down from the flickering bulb to Ayaan's face leaning in.",
+      "narration_english": "Inside the oilcloth, cold and heavy: a black basalt tablet, older than the museum itself.",
+      "narration_urdu": "تیل کے کپڑے کے اندر، ٹھنڈی اور بھاری: ایک سیاہ بسالٹ کی تختی، خود میوزیم سے بھی پرانی۔",
+      "image_prompt": "Photorealistic cinematic overhead shot of a wooden workbench in a dusty basement, a rectangular black basalt tablet 30 cm by 20 cm being unwrapped from oilcloth by a young man's hands, matte jet-black stone covered in rows of shallow geometric cuneiform-like engravings, a chipped upper-right corner, cold grey daylight, warm bulb glow, dust particles, anamorphic 2.39:1, shallow depth of field, soft film grain.",
+      "video_prompt": "Overhead shot: hands unfold an oilcloth bundle corner by corner on a wooden workbench, revealing a heavy black basalt tablet with rows of shallow engravings and a chipped upper-right corner. The overhead bulb flickers once. Camera tilts down from the bulb to the young man's face leaning in, glasses catching the light. Photorealistic, natural practical lighting, 24fps.",
+      "image_path": "assets/images/scene_04.png"
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 11,
+      "location": "Lahore Museum - Basement Storage Room B, workbench",
+      "time_and_weather": "Late autumn, midday, desk lamp switched on, room otherwise dim",
+      "characters_present": [
+        "Ayaan Raza"
+      ],
+      "starting_action": "Ayaan leans over the unwrapped basalt tablet, switches on the small brass desk lamp, and adjusts his wire-rimmed glasses to examine the circular engravings.",
+      "main_action": "He brushes dust from the engravings with a soft brush and examines the surface with a magnifier, revealing the circular recess at the centre of the tablet.",
+      "ending_action": "His thumb accidentally brushes the recess. A faint cyan-white pulse runs across the stone. He jerks his hand back.",
+      "continuity_from_previous": "He is now examining the tablet he just unwrapped, and finds the recess that will wake it.",
+      "continuity_to_next": "The pulse he just saw makes him test the recess deliberately in the next scene.",
+      "camera_direction": "Macro insert shots of the brush and engravings, then a rack focus from the magnifier to the recess, ending on a fast push-in as the pulse flashes and his hand snaps back.",
+      "narration_english": "Rows of shallow engravings. A chipped corner. And at the centre, a circular recess that seems to swallow the lamplight.",
+      "narration_urdu": "کند نقشوں کی قطاریں۔ ایک ٹوٹا ہوا کونا۔ اور بیچ میں ایک گول گڑھا جو چراغ کی روشنی نگل لیتا ہے۔",
+      "image_prompt": "Photorealistic cinematic macro shot of a black basalt tablet under a small brass desk lamp, a soft brush clearing dust from rows of shallow geometric engravings, a circular recess at the centre catching the light, a magnifier held by a hand with a thin brass restorer's toolkit belt visible, warm tungsten lamp glow against cold basement shadows, extreme shallow depth of field, anamorphic 2.39:1, film grain.",
+      "video_prompt": "Macro shot: a soft brush sweeps dust from engraved black stone under a brass desk lamp. A magnifier passes over the surface. Rack focus lands on a circular recess at the centre. A thumb brushes the recess and a faint cyan-white pulse ripples across the engravings. The hand snaps back. Camera pushes in fast on the pulse. Photorealistic, practical lighting, 24fps.",
+      "image_path": "assets/images/scene_05.png"
+    },
+    {
+      "scene_number": 6,
+      "duration_seconds": 11,
+      "location": "Lahore Museum - Basement Storage Room B, workbench",
+      "time_and_weather": "Late autumn, afternoon, dim basement, desk lamp on",
+      "characters_present": [
+        "Ayaan Raza"
+      ],
+      "starting_action": "Ayaan writes a line in his notebook, then looks up at the tablet, breathing slowly.",
+      "main_action": "He presses his thumb firmly into the circular recess. The engravings light up line by line in cyan-white, spreading outward like frost.",
+      "ending_action": "The light dies. He looks around the empty room, chest rising and falling, alone with what he has just seen.",
+      "continuity_from_previous": "He is deliberately repeating the accidental pulse from the previous scene to confirm it was real.",
+      "continuity_to_next": "Having confirmed the tablet works, he will now test it on a small object.",
+      "camera_direction": "Static medium shot of Ayaan at the bench, then a slow push onto the tablet as the engravings ignite, ending on a whip-pan to the empty room.",
+      "narration_english": "His thumb brushes the recess. The engravings wake, line by line, like something remembering how to breathe.",
+      "narration_urdu": "اس کا انگوٹھا گڑھے کو چھوتا ہے۔ نقش لکیر در لکیر جاگ اٹھتے ہیں، جیسے کوئی سانس لینا یاد کر رہا ہو۔",
+      "image_prompt": "Photorealistic cinematic medium shot of a young Pakistani man in a beige kurta and dark-green apron pressing his thumb into the circular recess of a black basalt tablet on a wooden workbench, cyan-white light spreading along the engraved lines like frost, his face lit from below by the glow, round wire-rimmed glasses reflecting the light, dark basement behind him, anamorphic 2.39:1, shallow depth of field, soft film grain.",
+      "video_prompt": "Medium shot: the man writes in a notebook, looks up, breathes, then presses his thumb into a circular recess on black stone. Cyan-white light ignites along the engravings and spreads outward like frost across the tablet. The light dies. He whips his head around to check the empty room. Camera pushes in on the tablet then pans quickly to the shadows. Photorealistic, practical lighting, 24fps.",
+      "image_path": "assets/images/scene_06.png"
+    },
+    {
+      "scene_number": 7,
+      "duration_seconds": 11,
+      "location": "Lahore Museum - Basement Storage Room B, shelf beside the workbench",
+      "time_and_weather": "Late autumn, late afternoon, dim basement, desk lamp on",
+      "characters_present": [
+        "Ayaan Raza"
+      ],
+      "starting_action": "Ayaan lifts a small terracotta sparrow figurine from a dusty shelf and turns it in his fingers.",
+      "main_action": "He carries it to the workbench and places it gently on the flat surface of the black basalt tablet, then steps back two paces.",
+      "ending_action": "The outline of the clay sparrow begins to glow faintly, its edges softening. Ayaan holds his breath.",
+      "continuity_from_previous": "Having proven the tablet responds, he is now testing it on the smallest, least valuable object he can find.",
+      "continuity_to_next": "The softening glow leads directly into the full conversion of the sparrow.",
+      "camera_direction": "Close-up on his hands lifting the figurine, then a slow lateral track as he places it, ending on a locked-off shot of the sparrow on the tablet as the glow begins.",
+      "narration_english": "On the shelf, a terracotta sparrow, cracked and forgotten. He places it on the stone.",
+      "narration_urdu": "شیلف پر مٹی کی ایک چڑیا، پھٹی اور بھولی ہوئی۔ وہ اسے پتھر پر رکھتا ہے۔",
+      "image_prompt": "Photorealistic cinematic close-up of a hand lifting a small terracotta sparrow figurine with a cracked wing and faded ochre paint from a dusty museum shelf, then placing it on the flat surface of a black basalt tablet on a wooden workbench, warm desk lamp glow, cold basement shadows, cyan-white light beginning to trace the sparrow's outline, anamorphic 2.39:1, extreme shallow depth of field, film grain.",
+      "video_prompt": "Close-up: a hand turns a small cracked terracotta sparrow figurine in the lamplight, carries it to a workbench and sets it on a black basalt tablet. The man steps back two paces. The sparrow's outline begins to glow cyan-white and its edges soften. Camera slowly tracks sideways and locks off on the figurine. Photorealistic, practical lighting, 24fps.",
+      "image_path": "assets/images/scene_07.png"
+    },
+    {
+      "scene_number": 8,
+      "duration_seconds": 11,
+      "location": "Lahore Museum - Basement Storage Room B, full room",
+      "time_and_weather": "Late autumn, evening, basement in near-darkness except the tablet glow",
+      "characters_present": [
+        "Ayaan Raza"
+      ],
+      "starting_action": "The terracotta sparrow dissolves into a cloud of cyan-white particles above the tablet.",
+      "main_action": "The particles gather, spin, and reform into a living luminous sparrow made of moving light, which beats its wings and lifts off the stone.",
+      "ending_action": "The light sparrow circles the dark basement, trailing faint sparks, and Ayaan turns slowly to follow it with his eyes.",
+      "continuity_from_previous": "The softening glow on the figurine completes here into full conversion.",
+      "continuity_to_next": "The living sparrow will land on his hand, triggering the first memory loss.",
+      "camera_direction": "Locked-off wide shot as the conversion happens, then a smooth crane-up following the sparrow's flight path around the room.",
+      "narration_english": "The clay dissolves into light. And the light gathers, beats its wings, and becomes alive.",
+      "narration_urdu": "مٹی روشنی میں گھل جاتی ہے۔ اور وہ روشنی جمع ہو کر پر پھڑپھڑاتی ہے، اور زندہ ہو جاتی ہے۔",
+      "image_prompt": "Photorealistic cinematic wide shot of a dark dusty museum basement, a small terracotta sparrow dissolving into a swirling cloud of cyan-white luminous particles above a black basalt tablet, the particles reforming into a glowing translucent sparrow made of moving light with visible wing feathers of light, the young man in a beige kurta and dark-green apron standing in silhouette watching, anamorphic 2.39:1, deep shadows, soft film grain.",
+      "video_prompt": "Wide shot: a clay sparrow on a black tablet dissolves into cyan-white particles that spiral upward and reform into a living luminous sparrow. It beats its wings, lifts off, and circles the dark basement trailing faint sparks. The man turns slowly, following it with his eyes. Camera cranes up smoothly along the flight path. Photorealistic, volumetric light, 24fps.",
+      "image_path": "assets/images/scene_08.png"
+    },
+    {
+      "scene_number": 9,
+      "duration_seconds": 11,
+      "location": "Lahore Museum - Basement Storage Room B, workbench area",
+      "time_and_weather": "Late autumn, night, basement lit only by the tablet and the light sparrow",
+      "characters_present": [
+        "Ayaan Raza"
+      ],
+      "starting_action": "The light sparrow glides down and lands on Ayaan's outstretched palm, its light reflecting on his glasses.",
+      "main_action": "He laughs softly, delighted - then a hard white flash bursts behind his eyes and he staggers backward against the workbench.",
+      "ending_action": "He stands still, trying to remember which bus brought him to the museum that morning. The memory is simply not there. He stares at his own empty hand.",
+      "continuity_from_previous": "The sparrow that circled the room in the previous scene now lands on him, triggering the tablet's price.",
+      "continuity_to_next": "His first lost memory pushes him to test the tablet again and to start recording what he loses.",
+      "camera_direction": "Intimate close-up on the sparrow landing on his palm, then a fast handheld shake as the flash hits, ending on a slow push-in on his confused face.",
+      "narration_english": "Then the flash. He tries to remember which bus brought him here this morning. The memory is simply gone.",
+      "narration_urdu": "پھر وہ چمک۔ وہ یاد کرنے کی کوشش کرتا ہے کہ آج صبح اسے کون سی بس یہاں لائی تھی۔ وہ یاد پوری طرح غائب ہے۔",
+      "image_prompt": "Photorealistic cinematic close-up of a glowing translucent sparrow made of cyan-white light perched on the open palm of a 27-year-old Pakistani man in a beige kurta and dark-green apron, its light reflecting in his round wire-rimmed glasses, his expression shifting from delight to confusion, dark basement behind, black basalt tablet glowing faintly on the workbench, anamorphic 2.39:1, extreme shallow depth of field, film grain.",
+      "video_prompt": "Close-up: a luminous light sparrow glides down and lands on an open palm. The man laughs softly. A hard white flash bursts behind his eyes, he staggers back against the workbench. He stands frozen, searching for a memory that is not there, then stares at his own empty hand. Camera shakes slightly on the flash then slowly pushes in on his face. Photorealistic, 24fps.",
+      "image_path": "assets/images/scene_09.png"
+    },
+    {
+      "scene_number": 10,
+      "duration_seconds": 11,
+      "location": "Lahore Museum - Basement Storage Room B, workbench",
+      "time_and_weather": "Late autumn, next morning, cold grey daylight from the high window, desk lamp on",
+      "characters_present": [
+        "Ayaan Raza"
+      ],
+      "starting_action": "The next morning, Ayaan returns to the basement with a notebook documenting his first memory loss. He places a cracked porcelain teacup on the black basalt tablet.",
+      "main_action": "The cup dissolves and reforms as a luminous glass cup of light that floats a hand's width above the stone, slowly rotating.",
+      "ending_action": "A white flash hits him. He grips the bench edge and whispers a name that will not come - his childhood friend's name is gone.",
+      "continuity_from_previous": "He has returned the next morning to test the tablet a second time, confirming the cost was not a one-time event.",
+      "continuity_to_next": "The second loss drives him to start a written record of everything he forgets.",
+      "camera_direction": "Static medium shot of the cup being placed, then a slow rise with the floating light cup, ending on a tight close-up of Ayaan gripping the bench.",
+      "narration_english": "He tries again. A cracked teacup becomes glass and light. And somewhere, a childhood friend loses his name.",
+      "narration_urdu": "وہ دوبارہ کوشش کرتا ہے۔ پھٹا ہوا چائے کا کپ شیشے اور روشنی بن جاتا ہے۔ اور کہیں، بچپن کے ایک دوست کا نام گم ہو جاتا ہے۔",
+      "image_prompt": "Photorealistic cinematic medium shot of a cracked porcelain teacup dissolving into a luminous translucent glass cup of cyan-white light floating above a black basalt tablet in a dusty basement, a young Pakistani man in a beige kurta and dark-green restoration apron gripping the wooden workbench edge, his face strained, round wire-rimmed glasses, cold grey daylight from a high barred window, anamorphic 2.39:1, shallow depth of field, film grain.",
+      "video_prompt": "Medium shot: a cracked porcelain cup is set on black stone and dissolves into cyan-white particles that reform as a floating luminous glass cup rotating above the tablet. A white flash hits the man. He grips the bench edge, whispers a name, and gets nothing back. Camera rises slowly with the floating cup then cuts tight to his strained face. Photorealistic, practical lighting, 24fps.",
+      "image_path": "assets/images/scene_10.png"
+    },
+    {
+      "scene_number": 11,
+      "duration_seconds": 11,
+      "location": "Lahore Museum - Basement Storage Room B, workbench and shelf",
+      "time_and_weather": "Late autumn, morning, dim basement, desk lamp on",
+      "characters_present": [
+        "Ayaan Raza"
+      ],
+      "starting_action": "Ayaan opens a fresh brown leather notebook and uncaps a pen.",
+      "main_action": "On the first page he writes in careful block letters: THINGS I HAVE LOST. Below it he lists the bus route, his friend's name, and a song he can no longer hum.",
+      "ending_action": "He tears out nothing, closes the notebook, and slides it deep inside a hollowed-out museum catalog volume on the shelf, pushing the volume back into line.",
+      "continuity_from_previous": "The second memory loss in the previous scene forces him to begin documenting what the tablet takes.",
+      "continuity_to_next": "The hidden notebook will later be found by Zara and will drive the final act.",
+      "camera_direction": "Overhead close-up on the notebook page as he writes, then a slow pull-back and a pan to the shelf as he hides the book.",
+      "narration_english": "So he starts a notebook. On the first page he writes: things I have lost. He hides it inside a hollow catalog.",
+      "narration_urdu": "تو وہ ایک کاپی شروع کرتا ہے۔ پہلے صفحے پر لکھتا ہے: وہ چیزیں جو میں کھو چکا ہوں۔ وہ اسے ایک کھوکھلی کیٹلاگ کے اندر چھپا دیتا ہے۔",
+      "image_prompt": "Photorealistic cinematic overhead close-up of a brown leather notebook on a dusty wooden workbench, a hand writing the words THINGS I HAVE LOST in block letters with a black pen, a brass desk lamp casting warm light, a black basalt tablet at the edge of frame, then the notebook being slid into a hollowed-out museum catalog volume on a shelf, anamorphic 2.39:1, extreme shallow depth of field, film grain.",
+      "video_prompt": "Overhead close-up: a hand writes THINGS I HAVE LOST on the first page of a brown leather notebook, then adds three short lines beneath. The notebook closes. Camera pulls back and pans to a shelf where the man slides the notebook inside a hollowed-out catalog volume and pushes it flush with the others. Photorealistic, warm practical light, 24fps.",
+      "image_path": "assets/images/scene_11.png"
+    },
+    {
+      "scene_number": 12,
+      "duration_seconds": 11,
+      "location": "Lahore Museum - Gallery Three, main exhibition hall",
+      "time_and_weather": "Late autumn, afternoon, flat overcast daylight through tall arched windows, gallery closed to the public",
+      "characters_present": [
+        "Ayaan Raza",
+        "Professor Nusrat Baig"
+      ],
+      "starting_action": "Professor Baig grips the corner of a dust sheet covering a steel trolley and pulls it away.",
+      "main_action": "Fourteen fragments of a shattered black basalt lion are laid out on the trolley. She explains it was the Heritage Wing's centrepiece, and that if it stood again, the wing could be saved.",
+      "ending_action": "She walks away down the gallery. Ayaan stays, looking from the fragments toward the dark stairwell that leads down to the basement.",
+      "continuity_from_previous": "The closing threat from scene two now has a concrete solution, and Ayaan knows exactly what he has downstairs.",
+      "continuity_to_next": "He will take the fragments down to the tablet that night.",
+      "camera_direction": "Slow reveal as the sheet falls, then a slow orbit around the trolley fragments, ending on a long lens shot of Ayaan's face as he looks toward the stairwell.",
+      "narration_english": "Gallery three. Fourteen fragments of a black basalt lion. Professor Baig says: restore this, and the wing survives.",
+      "narration_urdu": "گیلری نمبر تین۔ سیاہ بسالٹ کے شیر کے چودہ ٹکڑے۔ پروفیسر بیگ کہتی ہیں: اسے بحال کر دو، تو یہ ونگ بچ جائے گا۔",
+      "image_prompt": "Photorealistic cinematic shot in a closed museum gallery with tall arched windows and flat overcast light, a steel trolley holding fourteen broken fragments of a black basalt Indus-style lion statue, a 58-year-old Pakistani woman in an indigo sari with a gold border pulling back a dust sheet, a young man in a beige kurta and dark-green apron standing beside her, polished marble floor, anamorphic 2.39:1, shallow depth of field, soft film grain.",
+      "video_prompt": "A dust sheet falls away from a steel trolley revealing fourteen shattered fragments of a black basalt lion. The woman in the indigo sari gestures across the fragments while speaking. She walks out of frame down the gallery. The young man stays, looking from the fragments to a dark stairwell. Camera orbits slowly around the trolley then holds on his face. Photorealistic, overcast daylight, 24fps.",
+      "image_path": "assets/images/scene_12.png"
+    },
+    {
+      "scene_number": 13,
+      "duration_seconds": 11,
+      "location": "Lahore Museum - Basement Storage Room B, workbench",
+      "time_and_weather": "Late autumn, night, basement lit only by the desk lamp, rain beginning again outside",
+      "characters_present": [
+        "Ayaan Raza"
+      ],
+      "starting_action": "Ayaan wheels the steel trolley of lion fragments down the basement aisle and stops at the workbench.",
+      "main_action": "He lifts the largest fragment - the lion's chest and foreleg - and lays it across the surface of the black basalt tablet.",
+      "ending_action": "He wipes his palms on his apron, hesitates for three long seconds, then presses his thumb into the circular recess.",
+      "continuity_from_previous": "He has brought the fragments down from Gallery Three exactly as set up in the previous scene.",
+      "continuity_to_next": "The press on the recess begins the conversion of the lion in the next scene.",
+      "camera_direction": "Low tracking shot alongside the trolley wheels, then a slow push-in on the fragment being placed, ending on a tight insert of his thumb entering the recess.",
+      "narration_english": "That night he wheels the fragments down into the dark. He lays the largest piece on the tablet. Then he presses.",
+      "narration_urdu": "اُس رات وہ ٹکڑے اندھیرے میں نیچے لے جاتا ہے۔ سب سے بڑا ٹکڑا تختی پر رکھتا ہے۔ پھر دباتا ہے۔",
+      "image_prompt": "Photorealistic cinematic low tracking shot of a steel trolley loaded with broken black basalt lion fragments being wheeled down a dark dusty basement aisle by a young Pakistani man in a beige kurta and dark-green restoration apron, single desk lamp burning at a wooden workbench ahead, a black basalt tablet on the bench, rain streaking a high barred window, anamorphic 2.39:1, deep shadows, soft film grain.",
+      "video_prompt": "Low tracking shot beside rattling trolley wheels moving down a dark basement aisle. The man stops at the workbench, lifts the largest lion fragment and lays it across the black tablet. He wipes his palms on his apron, hesitates, then presses his thumb into the circular recess. Camera pushes in and cuts to a tight insert of his thumb. Photorealistic, practical lamplight, 24fps.",
+      "image_path": "assets/images/scene_13.png"
+    },
+    {
+      "scene_number": 14,
+      "duration_seconds": 11,
+      "location": "Lahore Museum - Basement Storage Room B, workbench and open floor",
+      "time_and_weather": "Late autumn, night, basement lit by tablet glow and the growing light of the lion",
+      "characters_present": [
+        "Ayaan Raza"
+      ],
+      "starting_action": "Cyan-white light runs through the largest fragment like veins through skin.",
+      "main_action": "Fragment by fragment, the remaining pieces on the trolley lift into the air, dissolve into particles, and reassemble into the full form of a lion made of living light.",
+      "ending_action": "The luminous basalt lion stands complete and still in the middle of the dark room. Ayaan's nose begins to bleed. He touches it and looks at the blood on his fingers.",
+      "continuity_from_previous": "The press on the recess in the previous scene now completes the full conversion.",
+      "continuity_to_next": "The completed lion turns toward him, and the price of the conversion is taken in the next scene.",
+      "camera_direction": "Slow circular crane around the assembling lion, ending on a tight close-up of blood on Ayaan's fingertips.",
+      "narration_english": "Light runs through the stone like veins. Fragment by fragment, the lion rises out of nothing.",
+      "narration_urdu": "روشنی پتھر میں رگوں کی طرح دوڑتی ہے۔ ٹکڑا در ٹکڑا، شیر عدم سے اٹھ کھڑا ہوتا ہے۔",
+      "image_prompt": "Photorealistic cinematic shot of a shattered black basalt lion reassembling in mid-air inside a dark dusty museum basement, fragments dissolving into cyan-white particles and reforming into a full luminous lion made of living light, a young Pakistani man in a beige kurta and dark-green apron standing below with blood running from his nose, round wire-rimmed glasses, single desk lamp behind him, anamorphic 2.39:1, volumetric light, soft film grain.",
+      "video_prompt": "Cyan-white light runs through a broken stone fragment like veins. The remaining fragments lift off a trolley, dissolve into particles and reassemble into a full luminous lion of living light standing in the dark room. The man stares up. Blood drips from his nose, he touches it and looks at his red fingers. Camera cranes in a slow circle around the assembling lion. Photorealistic, volumetric lighting, 24fps.",
+      "image_path": "assets/images/scene_14.png"
+    },
+    {
+      "scene_number": 15,
+      "duration_seconds": 11,
+      "location": "Lahore Museum - Basement Storage Room B, floor beside the workbench",
+      "time_and_weather": "Late autumn, night, basement lit only by the luminous lion, rain heavier outside",
+      "characters_present": [
+        "Ayaan Raza"
+      ],
+      "starting_action": "The luminous lion slowly turns its head and lowers its eyes toward Ayaan.",
+      "main_action": "A hard white flash tears through his skull. He clutches his head with both hands and drops to his knees on the concrete floor.",
+      "ending_action": "He tries to hear his mother's voice inside his mind - the way she said his name - and there is only silence. He curls forward and presses his forehead to the cold floor.",
+      "continuity_from_previous": "The completed lion in the previous scene now takes the largest payment yet.",
+      "continuity_to_next": "The next morning, Zara arrives at the museum, notices Ayaan's unusual condition, and begins searching for an explanation that will eventually lead her to his hidden notebook.",
+      "camera_direction": "Slow push-in on the lion's head turning, then a hard cut to handheld close-up as the flash hits, ending on a low-angle shot of him on the floor.",
+      "narration_english": "The lion turns its head toward him. And the price is taken: his mother's voice, gone from the inside of his mind.",
+      "narration_urdu": "شیر اپنا سر اس کی طرف موڑتا ہے۔ اور قیمت وصول ہو جاتی ہے: اس کی ماں کی آواز، اس کے ذہن کے اندر سے غائب۔",
+      "image_prompt": "Photorealistic cinematic low-angle shot of a young Pakistani man in a beige kurta and dark-green apron kneeling on a dusty concrete basement floor with his forehead pressed down, hands clutching his head, a huge luminous lion made of cyan-white living light standing behind him turning its head downward, rain streaking a high barred window, deep shadows, anamorphic 2.39:1, shallow depth of field, soft film grain.",
+      "video_prompt": "A luminous lion slowly turns its head and lowers its eyes. A hard white flash. The man clutches his head and drops to his knees on the concrete, then presses his forehead to the floor, searching for a voice that is no longer there. Camera pushes in on the lion then cuts to handheld low angle on the floor. Photorealistic, volumetric light, 24fps.",
+      "image_path": "assets/images/scene_15.png"
+    },
+    {
+      "scene_number": 16,
+      "duration_seconds": 11,
+      "location": "Lahore Museum - Central Courtyard with fountain, morning",
+      "time_and_weather": "Late autumn, next morning, dry, thin pale sunlight breaking through high cloud",
+      "characters_present": [
+        "Ayaan Raza",
+        "Zara Raza"
+      ],
+      "starting_action": "Zara walks across the courtyard with her film camera on its strap and hugs Ayaan tightly.",
+      "main_action": "She teases him about the dust on his apron. He smiles and answers her using a childhood nickname they stopped using years ago.",
+      "ending_action": "Her smile fades. She says nothing as he walks back toward the museum doors. She watches him go.",
+      "continuity_from_previous": "It is the morning after the lion's conversion, and his sister has come to visit him at work.",
+      "continuity_to_next": "Her suspicion sends her into the closed gallery with her camera in the next scene.",
+      "camera_direction": "Warm medium two-shot at the fountain, then a slow push-in on Zara's face as her smile fades, ending on a long lens shot of Ayaan walking away.",
+      "narration_english": "Morning. His sister Zara arrives with her camera. He greets her with the wrong nickname - a name they stopped using years ago.",
+      "narration_urdu": "صبح۔ اس کی بہن زارا اپنے کیمرے کے ساتھ آتی ہے۔ وہ اسے غلط نام سے پکارتا ہے — وہ نام جو وہ برسوں پہلے چھوڑ چکے تھے۔",
+      "image_prompt": "Photorealistic cinematic two-shot in a marble museum courtyard with a low fountain, thin pale sunlight through high cloud, a 22-year-old Pakistani woman in a mustard-yellow block-print kurta with a white dupatta and a vintage film camera on a brown strap hugging her older brother, a 27-year-old man in a beige kurta and dark-green restoration apron with dust on the apron, olive skin, long dark-brown side braid, small silver jhumka earrings, anamorphic 2.39:1, shallow depth of field, soft film grain.",
+      "video_prompt": "A young woman with a film camera crosses a marble courtyard and hugs her brother. She laughs and flicks dust off his apron. He smiles and answers with the wrong nickname. Her smile fades. He walks toward the museum doors. Camera pushes in on her face then holds long lens on him walking away. Photorealistic, soft overcast daylight, 24fps.",
+      "image_path": "assets/images/scene_16.png"
+    },
+    {
+      "scene_number": 17,
+      "duration_seconds": 11,
+      "location": "Lahore Museum - Gallery Three, closed exhibition hall",
+      "time_and_weather": "Late autumn, midday, gallery closed, dim overcast light through tall arched windows",
+      "characters_present": [
+        "Zara Raza"
+      ],
+      "starting_action": "Zara pushes the gallery door open a hand's width and slips inside, raising her camera to her eye.",
+      "main_action": "Through the viewfinder she sees the luminous basalt lion standing motionless between the covered display cases, and the light sparrow flickering past her lens.",
+      "ending_action": "She lowers the camera, breathing fast. The light creatures recede into the shadows at the far end of the gallery and vanish.",
+      "continuity_from_previous": "Her unease in the courtyard has driven her to look for what her brother is hiding.",
+      "continuity_to_next": "What she has seen forces the confrontation with Professor Baig and Ayaan in the following scenes.",
+      "camera_direction": "Handheld over-the-shoulder following her into the gallery, then a viewfinder-framed shot, ending on a slow pull-back as the creatures vanish.",
+      "narration_english": "Zara slips into the closed gallery. Through her lens: a lion made of light, and a sparrow that should not exist.",
+      "narration_urdu": "زارا بند گیلری میں چپکے سے داخل ہوتی ہے۔ اس کے کیمرے کے شیشے سے: روشنی کا بنا ہوا شیر، اور ایک چڑیا جو وجود نہیں رکھتی۔",
+      "image_prompt": "Photorealistic cinematic shot inside a dim closed museum gallery with tall arched windows, a 22-year-old Pakistani woman in a mustard-yellow kurta and white dupatta holding a vintage film camera to her eye, in the middle distance a huge luminous lion made of cyan-white living light standing between covered display cases, a small glowing sparrow of light streaking past, marble floor reflecting the glow, anamorphic 2.39:1, shallow depth of field, soft film grain.",
+      "video_prompt": "Handheld over-the-shoulder shot as a young woman slips through a gallery door and raises a film camera. Through the viewfinder: a luminous lion of cyan-white light standing motionless among covered cases, and a glowing sparrow flickering past the lens. She lowers the camera, breathing fast. The light creatures drift back into shadow and vanish. Photorealistic, dim overcast light, 24fps.",
+      "image_path": "assets/images/scene_17.png"
+    },
+    {
+      "scene_number": 18,
+      "duration_seconds": 11,
+      "location": "Lahore Museum - Gallery Three, beside the luminous lion",
+      "time_and_weather": "Late autumn, afternoon, gallery closed, flat overcast light",
+      "characters_present": [
+        "Ayaan Raza",
+        "Professor Nusrat Baig"
+      ],
+      "starting_action": "Professor Baig lifts the dust sheet off the lion's plinth and freezes.",
+      "main_action": "The luminous basalt lion stands fully restored in light. She reaches out and lays her palm flat against its chest - her hand passes straight through it with a soft shimmer.",
+      "ending_action": "She withdraws her hand slowly and turns to Ayaan with a question in her eyes. He says nothing and looks at the floor.",
+      "continuity_from_previous": "After Zara reports the impossible sighting in the gallery, Professor Baig arrives with her to verify what she saw and inspect the restored lion.",
+      "continuity_to_next": "Her discovery sets up the press preview that will expose Ayaan publicly.",
+      "camera_direction": "Slow reveal as the sheet falls, then a close-up on her hand passing through the light, ending on a two-shot with a long silent hold.",
+      "narration_english": "Professor Baig lifts the sheet. She reaches out to touch the lion - and her hand passes straight through it.",
+      "narration_urdu": "پروفیسر بیگ چادر ہٹاتی ہیں۔ وہ شیر کو چھونے کے لیے ہاتھ بڑھاتی ہیں — اور اس کا ہاتھ سیدھا اس کے پار سے گزر جاتا ہے۔",
+      "image_prompt": "Photorealistic cinematic shot in a closed museum gallery, a 58-year-old Pakistani woman in an indigo sari with a gold border and reading glasses on a gold chain reaching her palm toward the chest of a huge luminous lion made of cyan-white living light, her hand passing through the light with a soft shimmer, a young man in a beige kurta and dark-green apron standing behind her looking at the floor, marble floor, anamorphic 2.39:1, shallow depth of field, soft film grain.",
+      "video_prompt": "A woman in an indigo sari lifts a dust sheet off a plinth and freezes. A luminous lion of light stands fully formed. She reaches out and lays her palm flat against its chest, and her hand passes straight through with a soft shimmer. She withdraws it slowly and turns to the young man behind her. He says nothing. Photorealistic, overcast light, 24fps.",
+      "image_path": "assets/images/scene_18.png"
+    },
+    {
+      "scene_number": 19,
+      "duration_seconds": 11,
+      "location": "Lahore Museum - Gallery Three, press preview event",
+      "time_and_weather": "Late autumn, evening, gallery lit for an event, warm spotlights and camera flashes",
+      "characters_present": [
+        "Ayaan Raza",
+        "Professor Nusrat Baig",
+        "Zara Raza"
+      ],
+      "starting_action": "Camera flashes pop across the gallery as journalists crowd around the glowing lion.",
+      "main_action": "Applause fills the room. Professor Baig speaks at a podium. Ayaan stands at the edge of the crowd, expressionless, his apron still on.",
+      "ending_action": "A journalist turns to Ayaan and asks for his phone number. He opens his mouth, reaches for the number, and finds nothing there. Zara watches from across the room, her camera lowered.",
+      "continuity_from_previous": "The impossible restoration Baig discovered is now being presented to the public.",
+      "continuity_to_next": "Zara's silent observation of his blankness drives her confrontation with him that night.",
+      "camera_direction": "Wide sweeping shot of the crowd, then a handheld weave through the journalists, ending on a tight close-up of Ayaan's blank face and a cut to Zara across the room.",
+      "narration_english": "The press arrive. Flashes, applause, a saved museum. A journalist asks Ayaan for his phone number. He doesn't have one anymore.",
+      "narration_urdu": "صحافی آ جاتے ہیں۔ فلیش، تالیاں، ایک بچا ہوا میوزیم۔ ایک صحافی ایان سے فون نمبر پوچھتا ہے۔ اب اس کے پاس کوئی نمبر نہیں۔",
+      "image_prompt": "Photorealistic cinematic wide shot of a crowded museum gallery press event, journalists with cameras and microphones around a huge luminous lion made of cyan-white light, a 58-year-old woman in an indigo sari speaking at a podium, a 27-year-old Pakistani man in a beige kurta and dark-green restoration apron standing blank-faced at the edge of the crowd, a 22-year-old woman in a mustard-yellow kurta with a lowered film camera watching from across the room, camera flashes, anamorphic 2.39:1, shallow depth of field, film grain.",
+      "video_prompt": "Wide shot of a crowded gallery press event, camera flashes popping around a glowing lion of light. Applause. A woman in an indigo sari speaks at a podium. Handheld camera weaves through journalists to a blank-faced young man in an apron. A journalist asks him something. He opens his mouth and finds nothing. Cut to his sister across the room, camera lowered. Photorealistic, event lighting, 24fps.",
+      "image_path": "assets/images/scene_19.png"
+    },
+    {
+      "scene_number": 20,
+      "duration_seconds": 11,
+      "location": "Lahore Museum - Central Courtyard, beside the fountain at night",
+      "time_and_weather": "Late autumn, night, cold and dry, clear sky, courtyard lit by two sodium lamps",
+      "characters_present": [
+        "Ayaan Raza",
+        "Zara Raza"
+      ],
+      "starting_action": "Zara steps in front of Ayaan near the fountain and grabs his arm hard.",
+      "main_action": "She demands the truth about what he is doing to himself. He says only: I am paying for it, Zara. I just don't know with what.",
+      "ending_action": "She releases his arm, and then follows him without a word as he turns toward the basement stairs.",
+      "continuity_from_previous": "What she saw at the press event has forced this confrontation.",
+      "continuity_to_next": "She follows him down, and in the next scene she will see the tablet.",
+      "camera_direction": "Handheld medium two-shot circling the pair, then a slow push-in on his face, ending on a wide shot of the two walking toward the basement stairs.",
+      "narration_english": "In the courtyard, Zara grabs his arm. Tell me the truth. He says only: I am paying for it, Zara. I just don't know with what.",
+      "narration_urdu": "صحن میں زارا اس کا بازو پکڑتی ہے۔ مجھے سچ بتاؤ۔ وہ صرف اتنا کہتا ہے: میں اس کی قیمت دے رہا ہوں، زارا۔ مجھے بس معلوم نہیں کہ کس چیز سے۔",
+      "image_prompt": "Photorealistic cinematic night shot in a marble museum courtyard beside a low fountain, two sodium lamps casting orange pools of light, a 22-year-old Pakistani woman in a mustard-yellow kurta and white dupatta gripping the arm of a 27-year-old man in a beige kurta and dark-green apron, both breath visible in the cold air, long dark braid, round wire-rimmed glasses, anamorphic 2.39:1, shallow depth of field, soft film grain.",
+      "video_prompt": "Handheld night shot: a young woman steps in front of her brother by a fountain and grips his arm hard, speaking fast. He answers quietly. She releases him. He turns and walks toward a dark stairwell, and she follows without a word. Camera circles them then pulls wide as they cross the courtyard. Photorealistic, sodium lamp light, 24fps.",
+      "image_path": "assets/images/scene_20.png"
+    },
+    {
+      "scene_number": 21,
+      "duration_seconds": 11,
+      "location": "Lahore Museum - Basement Storage Room B, workbench",
+      "time_and_weather": "Late autumn, night, basement lit by the desk lamp and the tablet's faint glow",
+      "characters_present": [
+        "Ayaan Raza",
+        "Zara Raza"
+      ],
+      "starting_action": "Zara steps off the last stair and sees the black basalt tablet on the workbench, its engravings faintly lit.",
+      "main_action": "She crosses to him and begs him to stop using it. He looks past her at the tablet and says: one more. Just one more, and the museum is safe forever.",
+      "ending_action": "She turns and leaves, slamming the steel basement door behind her. Ayaan stands alone, and his hand moves to his pocket.",
+      "continuity_from_previous": "She followed him down in the previous scene and now sees the source of everything.",
+      "continuity_to_next": "Alone with the tablet, he reaches for the locket in his pocket in the next scene.",
+      "camera_direction": "Slow reveal from her point of view down the aisle, then a tense two-shot, ending on a tight shot of his hand sliding into his pocket.",
+      "narration_english": "She sees the tablet. She begs him to stop. He says: one more. Just one more, and the museum is safe forever.",
+      "narration_urdu": "وہ تختی دیکھتی ہے۔ وہ اسے رکنے کی منت کرتی ہے۔ وہ کہتا ہے: ایک اور۔ بس ایک اور، اور میوزیم ہمیشہ کے لیے محفوظ۔",
+      "image_prompt": "Photorealistic cinematic shot in a dusty basement, a 22-year-old Pakistani woman in a mustard-yellow kurta and white dupatta standing at the foot of the stairs looking at a black basalt tablet glowing faintly on a wooden workbench, a 27-year-old man in a beige kurta and dark-green apron standing beside it, single desk lamp, deep shadows, anamorphic 2.39:1, shallow depth of field, soft film grain.",
+      "video_prompt": "A young woman steps off the last stair and sees a faintly glowing black tablet on a workbench. She crosses to her brother and pleads with him, hands moving. He looks past her at the tablet and speaks quietly. She turns and leaves, slamming a steel door. He stands alone, and his hand slides into his pocket. Photorealistic, practical lamplight, 24fps.",
+      "image_path": "assets/images/scene_21.png"
+    },
+    {
+      "scene_number": 22,
+      "duration_seconds": 11,
+      "location": "Lahore Museum - Basement Storage Room B, workbench",
+      "time_and_weather": "Late autumn, night, basement lit by desk lamp and the rising tablet glow",
+      "characters_present": [
+        "Ayaan Raza",
+        "Zara Raza"
+      ],
+      "starting_action": "Ayaan pulls a small brass oval locket from his pocket and opens it to a faded sepia photograph of his mother.",
+      "main_action": "He looks at her face for a long moment, then closes the locket and sets it on the black basalt tablet. The locket dissolves into a hovering oval of cyan-white light.",
+      "ending_action": "A white flash hits him. He stares at the empty air where the locket was, and cannot remember what his mother looked like. Zara appears in the doorway behind him.",
+      "continuity_from_previous": "Alone after Zara's exit, he makes the one use he swore he would never make.",
+      "continuity_to_next": "Zara sees Ayaan lose the memory of his mother's face, then notices the hollowed museum catalog on the shelf and realizes it may contain the explanation she needs.",
+      "camera_direction": "Extreme close-up on the locket photograph, then a slow push-in on the tablet as the locket converts, ending on a wide shot with Zara framed in the doorway.",
+      "narration_english": "From his pocket: a brass locket, and his mother's face inside it. He sets it on the stone. The light takes her.",
+      "narration_urdu": "اس کی جیب سے: ایک پیتل کا لاکٹ، اور اس میں اس کی ماں کا چہرہ۔ وہ اسے پتھر پر رکھتا ہے۔ روشنی اسے لے لیتی ہے۔",
+      "image_prompt": "Photorealistic cinematic close-up of a small brass oval locket open in a man's hands showing a faded sepia photograph of a woman, then the locket resting on a black basalt tablet dissolving into a hovering oval of cyan-white light, the man in a beige kurta and dark-green apron staring blankly, a young woman in a mustard-yellow kurta silhouetted in the basement doorway behind him, anamorphic 2.39:1, extreme shallow depth of field, film grain.",
+      "video_prompt": "Extreme close-up: hands open a brass locket to a faded sepia photograph of a woman. He looks at it a long moment, closes it, and sets it on black stone. The locket dissolves into a hovering oval of cyan-white light. A white flash. He stares at empty air, unable to recall her face. A young woman appears in the doorway. Photorealistic, practical light, 24fps.",
+      "image_path": "assets/images/scene_22.png"
+    },
+    {
+      "scene_number": 23,
+      "duration_seconds": 11,
+      "location": "Lahore Museum - Basement Storage Room B, shelf and workbench",
+      "time_and_weather": "Late autumn, night, basement lit by desk lamp and the drifting light-locket",
+      "characters_present": [
+        "Zara Raza"
+      ],
+      "starting_action": "Zara pulls the hollowed-out catalog volume from the shelf and shakes the brown leather notebook out into her hands.",
+      "main_action": "She opens it and reads page after page of her brother's careful handwriting: bus route, friend's name, a song, a birthday, their mother's voice.",
+      "ending_action": "She closes the notebook against her chest and weeps silently, then lifts her eyes toward the black basalt tablet on the bench.",
+      "continuity_from_previous": "She returned to the doorway, saw what he did, and now searches for the truth he has been hiding.",
+      "continuity_to_next": "Knowing the full list, she will be beside him when he tries to reverse the tablet.",
+      "camera_direction": "Handheld follow to the shelf, then a tight over-the-shoulder shot on the notebook pages, ending on a slow tilt up from her face to the tablet.",
+      "narration_english": "Zara finds the hidden notebook. Page after page of things her brother no longer owns. She reads his handwriting and weeps.",
+      "narration_urdu": "زارا چھپی ہوئی کاپی ڈھونڈ لیتی ہے۔ صفحہ در صفحہ وہ چیزیں جو اس کے بھائی کے پاس اب نہیں۔ وہ اس کی لکھائی پڑھتی ہے اور رو پڑتی ہے۔",
+      "image_prompt": "Photorealistic cinematic shot in a dim dusty basement, a 22-year-old Pakistani woman in a mustard-yellow kurta and white dupatta holding an open brown leather notebook filled with handwritten lists, tears on her cheeks, a hollowed-out museum catalog volume open on the shelf beside her, a black basalt tablet glowing faintly on the workbench behind, a hovering oval of cyan-white light drifting near the ceiling, anamorphic 2.39:1, shallow depth of field, film grain.",
+      "video_prompt": "Handheld follow shot: a young woman pulls a hollowed catalog volume from a shelf and shakes out a brown leather notebook. She opens it and reads page after page of handwriting. Her face crumples. She closes the notebook against her chest and weeps silently, then lifts her eyes toward the glowing tablet on the bench. Photorealistic, warm lamplight, 24fps.",
+      "image_path": "assets/images/scene_23.png"
+    },
+    {
+      "scene_number": 24,
+      "duration_seconds": 11,
+      "location": "Lahore Museum - Basement Storage Room B, workbench",
+      "time_and_weather": "Late autumn, late night, basement lit by desk lamp and the hovering light-locket",
+      "characters_present": [
+        "Ayaan Raza",
+        "Zara Raza"
+      ],
+      "starting_action": "Ayaan cups the hovering oval of light that was his mother's locket and lowers it back onto the surface of the black basalt tablet.",
+      "main_action": "Nothing happens. Then new engravings burn themselves into the stone, glowing deep cyan, forming a single line of geometric script that resolves into meaning: light does not return. It only gives.",
+      "ending_action": "The light-locket drifts gently out of his hands and rises away from him. Zara stands beside him, the notebook still in her arms.",
+      "continuity_from_previous": "Having learned from the notebook what he has lost, he now tries to give a memory back and is refused.",
+      "continuity_to_next": "The tablet's law makes destruction the only remaining option, which Baig will confirm in the next scene.",
+      "camera_direction": "Slow push-in on the locket being set down, then a locked-off shot of the tablet as the new engravings burn in, ending on a slow pull-back as the light drifts upward.",
+      "narration_english": "He tries to give the memory back. New engravings burn into the stone: light does not return. It only gives.",
+      "narration_urdu": "وہ یاد واپس کرنے کی کوشش کرتا ہے۔ پتھر پر نئے نقش جل اٹھتے ہیں: روشنی واپس نہیں آتی۔ وہ صرف دیتی ہے۔",
+      "image_prompt": "Photorealistic cinematic close-up of a hovering oval of cyan-white light being lowered onto a black basalt tablet by a young man's hands, new glowing geometric engravings burning into the stone surface, a 22-year-old woman in a mustard-yellow kurta holding a brown leather notebook standing beside him, dim basement, single desk lamp, anamorphic 2.39:1, extreme shallow depth of field, film grain.",
+      "video_prompt": "Close-up: hands cup a hovering oval of light and lower it onto black stone. Nothing happens. Then new engravings burn into the tablet in deep glowing cyan, forming a line of geometric script. The light-locket drifts out of his hands and rises away. Camera pushes in on the burning engravings then pulls back slowly. Photorealistic, practical lighting, 24fps.",
+      "image_path": "assets/images/scene_24.png"
+    },
+    {
+      "scene_number": 25,
+      "duration_seconds": 11,
+      "location": "Lahore Museum - Basement Storage Room B, full room",
+      "time_and_weather": "Late autumn, pre-dawn, basement lit by torch, desk lamp and the drifting light creatures",
+      "characters_present": [
+        "Ayaan Raza",
+        "Zara Raza",
+        "Professor Nusrat Baig"
+      ],
+      "starting_action": "Professor Baig comes down the stairs with a brass torch, sweeping its beam across the room.",
+      "main_action": "The beam finds the black basalt tablet, the drifting light-locket, the luminous sparrow and the notebook in Zara's arms. Baig takes it all in without speaking.",
+      "ending_action": "She lowers the torch and says quietly: the tablet must be broken. And when it breaks, everything he gave will be released at once.",
+      "continuity_from_previous": "The tablet's refusal to return memory forces the question of what to do with it, and Baig arrives with the answer.",
+      "continuity_to_next": "His decision to break the tablet sets up the final act in Gallery Three.",
+      "camera_direction": "Slow pan following the torch beam across the room, then a tight three-shot, ending on a close-up of Baig's face as she speaks the warning.",
+      "narration_english": "Professor Baig sees everything. She says: the tablet must be broken. And when it breaks, everything he gave will be released at once.",
+      "narration_urdu": "پروفیسر بیگ سب کچھ دیکھ لیتی ہیں۔ وہ کہتی ہیں: تختی توڑنی ہوگی۔ اور جب وہ ٹوٹے گی، جو کچھ اس نے دیا سب ایک ساتھ آزاد ہو جائے گا۔",
+      "image_prompt": "Photorealistic cinematic shot in a dark basement, a 58-year-old Pakistani woman in an indigo sari holding a brass torch whose beam sweeps across a black basalt tablet on a workbench, a hovering oval of cyan-white light, a small luminous sparrow of light, a young man in a beige kurta and dark-green apron and a young woman in a mustard-yellow kurta holding a brown leather notebook, deep shadows, anamorphic 2.39:1, shallow depth of field, film grain.",
+      "video_prompt": "A woman in an indigo sari descends basement stairs with a brass torch, sweeping the beam across the room. It finds a black tablet, a drifting oval of light, a luminous sparrow, and a notebook held by a young woman. She lowers the torch and speaks quietly, warning them. Camera pans with the beam then settles into a tight three-shot. Photorealistic, torch light, 24fps.",
+      "image_path": "assets/images/scene_25.png"
+    },
+    {
+      "scene_number": 26,
+      "duration_seconds": 11,
+      "location": "Lahore Museum - Basement Storage Room B, workbench, then the basement stairs",
+      "time_and_weather": "Late autumn, pre-dawn, basement lit by desk lamp, cold blue light beginning at the high window",
+      "characters_present": [
+        "Ayaan Raza",
+        "Zara Raza"
+      ],
+      "starting_action": "Ayaan sits on a wooden crate with the black basalt tablet on his knees, Zara seated beside him.",
+      "main_action": "He says he will lose everything at once rather than one piece at a time. She takes his hand and does not argue.",
+      "ending_action": "He stands, lifts the tablet against his chest, and walks toward the stairs. Zara follows a step behind him.",
+      "continuity_from_previous": "Baig's warning in the previous scene has given him the terms of his choice, and he makes it.",
+      "continuity_to_next": "He carries the tablet up to Gallery Three, where the final act will happen.",
+      "camera_direction": "Intimate static two-shot on the crate, then a slow tracking shot behind them as they climb the stairs, ending on a low-angle shot of the tablet in his arms.",
+      "narration_english": "Before dawn he decides. He will lose it all in one moment, rather than one piece at a time.",
+      "narration_urdu": "صبح سے پہلے وہ فیصلہ کرتا ہے۔ وہ سب کچھ ایک لمحے میں کھو دے گا، بجائے یہ کہ ٹکڑا ٹکڑا کھوتا رہے۔",
+      "image_prompt": "Photorealistic cinematic shot in a dim basement pre-dawn light, a 27-year-old Pakistani man in a beige kurta and dark-green apron sitting on a wooden crate with a black basalt tablet on his knees, a 22-year-old woman in a mustard-yellow kurta and white dupatta seated beside him holding his hand, cold blue light at a high barred window, single desk lamp, anamorphic 2.39:1, shallow depth of field, soft film grain.",
+      "video_prompt": "Static two-shot: a young man sits on a wooden crate with a black tablet on his knees, his sister beside him. He speaks quietly. She takes his hand and does not argue. He stands, lifts the tablet against his chest and walks toward the stairs, she follows a step behind. Camera tracks low behind them up the stairs. Photorealistic, cold pre-dawn light, 24fps.",
+      "image_path": "assets/images/scene_26.png"
+    },
+    {
+      "scene_number": 27,
+      "duration_seconds": 11,
+      "location": "Lahore Museum - Gallery Three, central stone plinth",
+      "time_and_weather": "Late autumn, dawn, gallery lit only by the light creatures and first grey light through tall windows",
+      "characters_present": [
+        "Ayaan Raza",
+        "Zara Raza"
+      ],
+      "starting_action": "Ayaan sets the black basalt tablet down flat on the central stone plinth in the middle of Gallery Three.",
+      "main_action": "The luminous lion steps forward out of the shadows, the light sparrow settles on the plinth's edge, the luminous cup floats nearer, and the light-locket drifts down to hover above the tablet.",
+      "ending_action": "Ayaan picks up a mason's hammer from the floor beside the plinth and raises it above his shoulder. Zara steps back, hands over her mouth.",
+      "continuity_from_previous": "He has carried the tablet up from the basement exactly as set up in the previous scene.",
+      "continuity_to_next": "The raised hammer falls in the next scene.",
+      "camera_direction": "Slow low-angle shot of the tablet being set down, then a wide circular crane showing the light creatures gathering, ending on a tight shot of the hammer rising.",
+      "narration_english": "He sets the tablet on the plinth in gallery three. The lion, the sparrow, the cup, the locket - they gather to watch.",
+      "narration_urdu": "وہ تختی گیلری نمبر تین کے چبوترے پر رکھتا ہے۔ شیر، چڑیا، کپ، لاکٹ — سب دیکھنے کے لیے جمع ہو جاتے ہیں۔",
+      "image_prompt": "Photorealistic cinematic wide shot in a dim museum gallery at dawn, a black basalt tablet set flat on a central stone plinth, a huge luminous lion of cyan-white light stepping forward from the shadows, a small glowing sparrow perched on the plinth edge, a luminous glass cup floating nearby, a hovering oval of light above the tablet, a young man in a beige kurta and dark-green apron raising a mason's hammer, a young woman in a mustard-yellow kurta stepping back, anamorphic 2.39:1, volumetric light, film grain.",
+      "video_prompt": "Low angle: a black tablet is set flat on a stone plinth. A luminous lion steps out of shadow, a glowing sparrow lands on the plinth edge, a luminous cup floats closer, an oval of light drifts down and hovers above the tablet. The man lifts a mason's hammer above his shoulder. The woman steps back, hands over her mouth. Camera cranes in a slow circle. Photorealistic, volumetric light, 24fps.",
+      "image_path": "assets/images/scene_27.png"
+    },
+    {
+      "scene_number": 28,
+      "duration_seconds": 11,
+      "location": "Lahore Museum - Gallery Three, central stone plinth",
+      "time_and_weather": "Late autumn, dawn, gallery lit by light creatures, first pale sun breaking through the tall windows",
+      "characters_present": [
+        "Ayaan Raza",
+        "Zara Raza"
+      ],
+      "starting_action": "The mason's hammer swings down and strikes the centre of the black basalt tablet.",
+      "main_action": "The tablet splits cleanly in two. A shockwave of cyan-white light erupts outward from the break, lifting dust and pushing the covered display cases back an inch.",
+      "ending_action": "The light expands until it fills the entire gallery, bleaching everything white. Ayaan is a dark silhouette at the centre of it.",
+      "continuity_from_previous": "The hammer raised in the previous scene now falls.",
+      "continuity_to_next": "The released light in the next scene holds every memory he traded away.",
+      "camera_direction": "Extreme close-up on the hammer impact, then a rapid pull-back to a wide shot as the shockwave expands, ending on a blinding white frame.",
+      "narration_english": "The hammer falls. The basalt splits. And every memory he ever traded away comes back as light.",
+      "narration_urdu": "ہتھوڑا گرتا ہے۔ بسالٹ چٹخ جاتا ہے۔ اور ہر یاد جو اس نے کبھی بیچی، روشنی بن کر واپس آتی ہے۔",
+      "image_prompt": "Photorealistic cinematic extreme close-up of a mason's hammer striking a black basalt tablet on a stone plinth, the stone splitting cleanly in two, a shockwave of cyan-white light erupting outward, dust blasted into the air, covered display cases pushed back, a young man in a beige kurta and dark-green apron silhouetted at the centre, a young woman shielding her eyes behind him, anamorphic 2.39:1, volumetric light, film grain.",
+      "video_prompt": "Extreme close-up: a hammer swings down and strikes black stone. The tablet splits cleanly. A shockwave of cyan-white light erupts outward, blasting dust, pushing display cases back. Camera pulls back rapidly to a wide shot as the light expands to fill the gallery and bleaches the frame white. Photorealistic, volumetric lighting, 24fps.",
+      "image_path": "assets/images/scene_28.png"
+    },
+    {
+      "scene_number": 29,
+      "duration_seconds": 11,
+      "location": "Lahore Museum - Gallery Three, centre of the room",
+      "time_and_weather": "Late autumn, dawn, gallery drowned in white light that slowly fades to grey",
+      "characters_present": [
+        "Ayaan Raza",
+        "Zara Raza"
+      ],
+      "starting_action": "Inside the white light, the luminous lion, sparrow, cup and locket circle slowly around Ayaan.",
+      "main_action": "One by one, the luminous objects dissolve into particles. The memories bound inside them appear as vivid images around Ayaan, then drift away into the gallery light instead of returning to him. He watches them vanish, unable to remember any of them.",
+      "ending_action": "The light dies. Ayaan collapses to the marble floor. Zara drops down and catches his head in her lap. The gallery is dark and silent.",
+      "continuity_from_previous": "The light released by the broken tablet in the previous scene now passes through him and leaves.",
+      "continuity_to_next": "He wakes the next morning with everything gone, which is where the final scene begins.",
+      "camera_direction": "Slow rotating wide shot inside the light, then a smooth descent to a low angle on the floor as Zara catches him, ending on a long held static shot of the dark gallery.",
+      "narration_english": "The light holds him. Then it lets go. He falls. Zara catches him, and the gallery goes dark and quiet.",
+      "narration_urdu": "روشنی اسے تھامے رکھتی ہے۔ پھر چھوڑ دیتی ہے۔ وہ گر پڑتا ہے۔ زارا اسے تھام لیتی ہے، اور گیلری تاریک اور خاموش ہو جاتی ہے۔",
+      "image_prompt": "Photorealistic cinematic wide shot inside a white flooded museum gallery, a huge luminous lion, a small glowing sparrow, a luminous glass cup and an oval of light circling slowly around a young man in a beige kurta and dark-green apron, the light creatures dissolving into particles that pour into his chest, a young woman in a mustard-yellow kurta reaching for him, marble floor, anamorphic 2.39:1, volumetric light, soft film grain.",
+      "video_prompt": "Rotating wide shot inside blinding white light: a luminous lion, sparrow, cup and locket circle slowly around the man. One by one they dissolve into particles that pour into his chest and scatter into the air. The light dies. He collapses. The woman drops down and catches his head in her lap. The gallery goes dark and silent. Camera descends smoothly to floor level. Photorealistic, 24fps.",
+      "image_path": "assets/images/scene_29.png"
+    },
+    {
+      "scene_number": 30,
+      "duration_seconds": 11,
+      "location": "Lahore Museum - Central Courtyard, stone bench beside the fountain",
+      "time_and_weather": "Late autumn, next morning, dry, soft pale sunlight through high cloud, mild and still",
+      "characters_present": [
+        "Ayaan Raza",
+        "Zara Raza"
+      ],
+      "starting_action": "Ayaan sits on a stone bench beside the fountain with a new brown leather notebook open on his knee, writing steadily.",
+      "main_action": "Zara sits beside him and describes their mother's face to him, line by line - her eyes, the small scar on her chin, the way she laughed - and he writes every word down.",
+      "ending_action": "A single faint spark drifts down out of the air and settles on the rim of the fountain, barely visible in the morning sun: a tiny luminous sparrow. Ayaan does not remember it, but he looks at it and smiles.",
+      "continuity_from_previous": "It is the morning after the tablet was destroyed, and he is rebuilding himself on paper.",
+      "continuity_to_next": "Final scene. The story closes on the written record and the small surviving light.",
+      "camera_direction": "Warm static two-shot on the bench, then a slow push-in on the notebook page, ending on a gentle rack focus from his smiling face to the tiny light sparrow on the fountain rim.",
+      "narration_english": "In the morning he writes it all down, so he will never lose it again. Zara sits beside him and describes their mother's face, line by line. He does not remember the sparrow. But he smiles.",
+      "narration_urdu": "صبح وہ سب کچھ لکھ لیتا ہے، تاکہ دوبارہ کبھی نہ کھوئے۔ زارا اس کے پاس بیٹھ کر اس کی ماں کا چہرہ لکیر در لکیر بیان کرتی ہے۔ اسے چڑیا یاد نہیں۔ مگر وہ مسکرا دیتا ہے۔",
+      "image_prompt": "Photorealistic cinematic shot in a marble museum courtyard in soft pale morning sunlight, a 27-year-old Pakistani man in a beige kurta and dark-green restoration apron sitting on a stone bench beside a low fountain writing in a new brown leather notebook, a 22-year-old woman in a mustard-yellow kurta and white dupatta seated beside him speaking gently, a tiny luminous sparrow of cyan-white light perched on the fountain rim, anamorphic 2.39:1, shallow depth of field, warm soft film grain.",
+      "video_prompt": "Warm static two-shot: a young man writes steadily in a new notebook on a stone bench beside a fountain while his sister sits beside him and describes a face to him, line by line. He writes every word. A single faint spark drifts down and settles on the fountain rim as a tiny luminous sparrow. He looks at it and smiles. Camera pushes in on the page then rack focuses to the sparrow. Photorealistic, soft morning light, 24fps.",
+      "image_path": "assets/images/scene_30.png"
+    }
+  ]
+}

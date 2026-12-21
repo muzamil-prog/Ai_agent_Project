@@ -1,0 +1,6 @@
+file '/workspaces/Ai_agent_Project/projects/02-vision-ai/long_form_engine/stories/the_last_signal/audio/segments/section_01.mp3'
+file '/workspaces/Ai_agent_Project/projects/02-vision-ai/long_form_engine/stories/the_last_signal/audio/segments/section_02.mp3'
+file '/workspaces/Ai_agent_Project/projects/02-vision-ai/long_form_engine/stories/the_last_signal/audio/segments/section_03.mp3'
+file '/workspaces/Ai_agent_Project/projects/02-vision-ai/long_form_engine/stories/the_last_signal/audio/segments/section_04.mp3'
+file '/workspaces/Ai_agent_Project/projects/02-vision-ai/long_form_engine/stories/the_last_signal/audio/segments/section_05.mp3'
+file '/workspaces/Ai_agent_Project/projects/02-vision-ai/long_form_engine/stories/the_last_signal/audio/segments/section_06.mp3'

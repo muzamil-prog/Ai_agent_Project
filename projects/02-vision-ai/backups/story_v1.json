@@ -1,0 +1,53 @@
+{
+    "title_english": "Where Dust Becomes Light",
+    "title_urdu": "جہاں خاک روشنی بنتی ہے",
+    "description": "A young museum restorer discovers a black basalt tablet that can convert matter into living light. Each miracle he performs is paid for with a piece of his own memory — until he must choose between a perfect, weightless world of code and the cracked, imperfect things he actually loves.",
+    "language": "English and Urdu",
+    "scenes": [
+        {
+            "scene_number": 1,
+            "duration_seconds": 8,
+            "narration_english": "Every city keeps a room nobody visits. Aariz spent three winters there, teaching dead things to breathe.",
+            "narration_urdu": "ہر شہر میں ایک کمرہ ہوتا ہے جہاں کوئی نہیں جاتا۔ عاریز نے وہاں تین سردیاں گزاریں، مُردہ چیزوں کو سانس لینا سکھاتے ہوئے۔",
+            "image_prompt": "Cinematic film still, night interior of a forgotten museum restoration archive: towering wooden shelves of broken artifacts, dust motes suspended in a single tungsten lamp glow, rain streaking a tall frosted window. A 24-year-old South Asian man, lean, tired eyes, ink-stained fingers, worn olive sweater, leans over a black basalt tablet carved with faint geometric grooves. A lightning flash rims the stone's edge. Anamorphic lens flare, shallow depth of field, 35mm film grain, teal shadows and amber highlights, Roger Deakins lighting, 2.39:1.",
+            "video_prompt": "Slow dolly-in from behind the man toward the tablet, dust drifting through the lamp beam, rain running down the glass, one lightning strobe, his breath faintly visible; camera settles as his fingertip slowly reaches for the stone. Subtle handheld drift, 24fps cinematic motion blur.",
+            "image_path": "assets/images/scene_01.png"
+        },
+        {
+            "scene_number": 2,
+            "duration_seconds": 8,
+            "narration_english": "The tablet was older than the museum's name. When his fingertip found the last unworn groove, the rusted nail in his hand became light.",
+            "narration_urdu": "وہ تختی میوزیم کے نام سے بھی پرانی تھی۔ جب اُس کی اُنگلی آخری نہ گھسی ہوئی لکیر پر پڑی، اُس کے ہاتھ میں پڑی زنگ آلود کیل روشنی بن گئی۔",
+            "image_prompt": "Extreme close-up, cinematic macro: a rusted iron nail resting in a young man's palm disintegrates into thousands of glowing amber particles and floating alphanumeric glyphs spiraling upward like embers, refracted through a lens flare. His face lit from below, eyes wide with awe and fear. Dark archive background in bokeh, cyan rim light, luminous dust, photoreal, shot on 65mm, Blade Runner 2049 color palette, high micro-detail.",
+            "video_prompt": "Macro slow-motion: the nail crumbles into particles, glyphs orbit the open palm, camera pushes in as the light swirls and reassembles into a translucent wireframe of the nail hovering above his hand; reflections of the glow dance across his pupils, rack focus from hand to face, particles drifting past the lens.",
+            "image_path": "assets/images/scene_02.png"
+        },
+        {
+            "scene_number": 3,
+            "duration_seconds": 8,
+            "narration_english": "In the light he saw it clearly: nothing is destroyed, everything is remembered. So he did the thing he had wanted for nine years — he brought his mother's music box back.",
+            "narration_urdu": "روشنی میں اُس نے صاف دیکھ لیا: کچھ بھی مٹتا نہیں، سب کچھ یاد رہتا ہے۔ پھر اُس نے وہ کام کیا جو نو برس سے چاہ رہا تھا — اپنی ماں کا میوزک باکس واپس لے آیا۔",
+            "image_prompt": "Cinematic film still: a dark room lit only by a hovering hologram of a small carved wooden music box rebuilt from threads of golden light and floating code, its tiny ballerina rotating inside. A young South Asian man sits before it, tears on his cheeks, a faded photograph of his mother on the table beside a cold cup of tea. Warm gold against deep blue, volumetric light shafts, floating dust, intimate close framing, shallow depth of field, 35mm grain.",
+            "video_prompt": "Slow orbit around the hovering light-constructed music box as particles assemble the lid and the tiny dancer begins to turn, camera drifts to the man's face as a tear catches the glow; the room pulses gently in rhythm with the faint melody, soft breathing focus, floating motes.",
+            "image_path": "assets/images/scene_03.png"
+        },
+        {
+            "scene_number": 4,
+            "duration_seconds": 8,
+            "narration_english": "But light has a price. Every object he saved took a piece of him — a face, a name, a rainy afternoon. And the tablet had begun to count.",
+            "narration_urdu": "لیکن روشنی کی قیمت ہوتی ہے۔ جو چیز بھی اُس نے بچائی، اُس سے کچھ لے لی — ایک چہرہ، ایک نام، بارش والی ایک شام۔ اور تختی گنتی شروع کر چکی تھی۔",
+            "image_prompt": "Cinematic film still, tense: a young man's right hand half-translucent, dissolving into blue-white pixels and veins of light at the fingertips, skin fracturing into digital fragments. Behind him the black basalt tablet hovers slightly above the table, projecting rows of scrolling glyphs like a warning countdown. A tall figure in a black coat stands silhouetted in the doorway beneath a red emergency light. Rain on the window, cold cyan and crimson palette, high contrast, anamorphic flare, 2.39:1.",
+            "video_prompt": "Camera circles the man as his hand flickers in and out of physical form, pixels drifting off his fingers; the tablet's glyphs scroll and pulse faster; the silhouette in the doorway steps forward as red light sweeps across the room; time-ramped slow motion with subtle glitch distortion and horizontal tearing.",
+            "image_path": "assets/images/scene_04.png"
+        },
+        {
+            "scene_number": 5,
+            "duration_seconds": 8,
+            "narration_english": "So on the last night, Aariz turned the light against itself. The tablet became dust, and everything he had taken came home — worn, cracked, real. The music box played. He remembered.",
+            "narration_urdu": "پس آخری رات عاریز نے روشنی کو اُس کے خلاف موڑ دیا۔ تختی خاک بن گئی، اور جو کچھ اُس نے چھینا تھا سب لوٹ آیا — پرانا، پھٹا ہوا، حقیقی۔ میوزک باکس بج اُٹھا۔ اُسے یاد آ گیا۔",
+            "image_prompt": "Cinematic wide shot at dawn: a rain-soaked stone street, the black basalt tablet crumbling into luminous ash that streams upward and disperses into a pale orange sky like data becoming weather. A young man kneels in the wet street holding a battered wooden music box, its lid open, a tiny ballerina turning. Water reflections mirroring the glow, warm sunrise against cool grey stone, hopeful and melancholic, 2.39:1, 35mm grain, shallow depth of field.",
+            "video_prompt": "Slow pull-back and crane up: the tablet disintegrates into glowing ash that rises and dissipates into the dawn sky, embers drifting past the kneeling man in the rain; camera ascends to reveal the waking city as the music box lid opens with a soft warm glow; final frame holds on his relieved, tear-streaked face as rain falls gently.",
+            "image_path": "assets/images/scene_05.png"
+        }
+    ]
+}

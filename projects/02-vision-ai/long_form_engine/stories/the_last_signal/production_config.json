@@ -1,0 +1,22 @@
+{
+  "project_name": "THE LAST SIGNAL",
+  "genre": "Cinematic Mystery Thriller",
+  "target_duration_seconds": 1800,
+  "target_duration_minutes": 30,
+  "primary_language": "english",
+  "secondary_language": "urdu",
+  "urdu_mode": "separate_version",
+  "ending_style": "mind_blowing_twist",
+  "visual_style": "photorealistic cinematic mystery",
+  "resolution": {
+    "width": 1920,
+    "height": 1080
+  },
+  "fps": 24,
+  "output_mode": "one_continuous_mp4",
+  "render_strategy": "continuous_timeline",
+  "create_individual_scene_videos": false,
+  "automatic_visual_changes": true,
+  "audio_video_synchronization": true,
+  "resume_supported": true
+}

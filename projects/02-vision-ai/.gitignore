@@ -1,0 +1,42 @@
+# API keys and environment secrets
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.bak
+.DS_Store
+
+# Generated video and audio cache
+
+# Generated video and audio cache
+assets/video/*
+assets/audio/*
+assets/images/scene_*.png
+assets/images/scene_*.jpg
+assets/images/pulid_tests/
+
+# Rendered outputs
+output/long/*
+output/shorts/*
+
+# Keep folder placeholders if needed
+!assets/video/.gitkeep
+!assets/audio/.gitkeep
+!output/long/.gitkeep
+!output/shorts/.gitkeep
